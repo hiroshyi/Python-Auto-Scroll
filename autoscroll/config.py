@@ -1,0 +1,5 @@
+MODE_PAGE_DOWN = "Page Down"
+MODE_SCROLL = "Scroll"
+MODE_ARROW = "Seta"
+
+DEFAULT_INTERVAL = 5
